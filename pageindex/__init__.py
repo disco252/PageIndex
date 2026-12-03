@@ -34,9 +34,9 @@ _LAZY = {
 }
 _SUBMODULES = {"agent_tools", "chat_stream", "client", "cloud_api", "errors",
                "flash", "imaging", "integrations", "local_api", "local_chat",
-               "local_store", "mcp_bridge", "page_extract", "page_index_classic",
-               "page_index_md", "page_search", "retry", "tree_optimize", "types",
-               "utils"}
+               "local_rank", "local_store", "mcp_bridge", "page_extract",
+               "page_index_classic", "page_index_md", "page_search", "retry",
+               "tree_optimize", "types", "utils"}
 
 
 def __getattr__(name):
